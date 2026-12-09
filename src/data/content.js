@@ -607,7 +607,7 @@ export const contacto = {
 export const cv = {
   titular: 'IT Incident Manager / SRE Analyst → SRE / DevOps Engineer',
   resumen:
-    'Más de 4 años en operaciones IT, con foco en la gestión de incidentes críticos P1/P2 (Major Incident Management) en Fintech y Telecomunicaciones: liderazgo de War Rooms, coordinación de equipos de hasta 9 personas, escalamiento, seguimiento de SLAs y KPIs, restauración del servicio bajo presión y cierre con RCA y acciones preventivas. Hoy oriento esa disciplina hacia SRE y DevOps —observabilidad, automatización y confiabilidad— con laboratorios propios donde inyecto fallas, mido detección y recuperación, y publico la bitácora de cada corrida.',
+    'Más de 4 años en operaciones IT, con foco en la gestión de incidentes críticos P1/P2 (Major Incident Management) en Fintech y Telecomunicaciones: liderazgo de War Rooms, coordinación de equipos, escalamiento, seguimiento de SLAs y KPIs, restauración del servicio bajo presión y cierre con RCA y acciones preventivas. Hoy oriento esa disciplina hacia SRE y DevOps —observabilidad, automatización y confiabilidad— con laboratorios propios donde inyecto fallas, mido detección y recuperación, y publico la bitácora de cada corrida.',
   secciones: {
     perfil: 'Perfil profesional',
     competencias: 'Competencias técnicas',
