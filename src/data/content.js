@@ -535,7 +535,8 @@ export const timeline = [
       'Monitoreo y diagnóstico con Dynatrace, Datadog, Elastic/Kibana y Zabbix; procesos batch con Control-M',
       'Comunicación de estado e impacto a stakeholders técnicos y de negocio',
       'Gestión de escalamientos y coordinación entre equipos de infraestructura, redes y desarrollo, en esquema 24×7',
-      'Trabajo sobre SLAs y KPIs de servicio con foco sostenido en la reducción del MTTR; documentación de procedimientos y runbooks',
+      'Coordinación de un equipo de analistas IT con horarios semanales escalonados, para sostener la cobertura del servicio',
+      'Seguimiento de SLAs y KPIs de servicio con foco sostenido en la reducción del MTTR; documentación de procedimientos, runbooks y post-mortems',
     ],
     tags: ['Major Incident', 'ITIL', 'RCA', 'Dynatrace', 'Datadog', 'Zabbix', 'Control-M', '24×7', 'SLA/SLO'],
   },
@@ -606,7 +607,7 @@ export const contacto = {
 export const cv = {
   titular: 'IT Incident Manager / SRE Analyst → SRE / DevOps Engineer',
   resumen:
-    'Más de 4 años en operaciones IT, con foco en la gestión de incidentes críticos P1/P2 (Major Incident Management) en Fintech y Telecomunicaciones: liderazgo de War Rooms, escalamiento, restauración del servicio bajo presión y cierre con RCA y acciones preventivas. Hoy oriento esa disciplina hacia SRE y DevOps —observabilidad, automatización y confiabilidad— con laboratorios propios donde inyecto fallas, mido detección y recuperación, y publico la bitácora de cada corrida.',
+    'Más de 4 años en operaciones IT, con foco en la gestión de incidentes críticos P1/P2 (Major Incident Management) en Fintech y Telecomunicaciones: liderazgo de War Rooms, coordinación de equipos de hasta 9 personas, escalamiento, seguimiento de SLAs y KPIs, restauración del servicio bajo presión y cierre con RCA y acciones preventivas. Hoy oriento esa disciplina hacia SRE y DevOps —observabilidad, automatización y confiabilidad— con laboratorios propios donde inyecto fallas, mido detección y recuperación, y publico la bitácora de cada corrida.',
   secciones: {
     perfil: 'Perfil profesional',
     competencias: 'Competencias técnicas',

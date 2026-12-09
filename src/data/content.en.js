@@ -427,7 +427,8 @@ export const timeline = timelineEs.map((item, i) => ({
         'Monitoring and diagnosis with Dynatrace, Datadog, Elastic/Kibana and Zabbix; batch processes with Control-M',
         'Communicating status and impact to technical and business stakeholders',
         'Escalation management and coordination across infrastructure, network and development teams on a 24×7 rotation',
-        'Working against SLAs and service KPIs with sustained focus on reducing MTTR; documenting procedures and runbooks',
+        'Coordinating a team of IT analysts on staggered weekly schedules to keep service coverage steady',
+        'Tracking SLAs and service KPIs with sustained focus on reducing MTTR; documenting procedures, runbooks and post-mortems',
       ],
     },
     {
@@ -479,7 +480,7 @@ export const contacto = {
 export const cv = {
   titular: 'IT Incident Manager / SRE Analyst → SRE / DevOps Engineer',
   resumen:
-    'Over 4 years in IT operations, focused on critical P1/P2 incident management (Major Incident Management) in Fintech and Telecommunications: leading War Rooms, escalations, restoring service under pressure and closing out with RCAs and preventive actions. Today I am directing that discipline towards SRE and DevOps — observability, automation and reliability — through personal labs where I inject faults, measure detection and recovery, and publish the log of every run.',
+    'Over 4 years in IT operations, focused on critical P1/P2 incident management (Major Incident Management) in Fintech and Telecommunications: leading War Rooms, coordinating teams of up to 9 people, managing escalations, tracking SLAs and KPIs, restoring service under pressure and closing out with RCAs and preventive actions. Today I am directing that discipline towards SRE and DevOps — observability, automation and reliability — through personal labs where I inject faults, measure detection and recovery, and publish the log of every run.',
   secciones: {
     perfil: 'Professional profile',
     competencias: 'Technical skills',
